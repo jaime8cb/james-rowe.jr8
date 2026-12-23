@@ -1,0 +1,3 @@
+document.querySelectorAll('[data-step]').forEach(function(b){b.onclick=function(){var t=document.querySelector('.track');t.scrollBy({left:b.dataset.step*t.clientWidth})}});
+var f=document.getElementById('quote');if(f)f.addEventListener('submit',function(e){e.preventDefault();var n=f.negocio.value.trim(),d=f.necesidad.value.trim();if(!n||!d){var c=n?f.necesidad:f.negocio;c.value='';c.reportValidity();return}
+window.location.href='https://wa.me/34644085932?text='+encodeURIComponent('Hola, me gustaría solicitar un presupuesto a JR STUDIO.\nNegocio: '+n+'\nNecesito: '+d)});
